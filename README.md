@@ -1,59 +1,68 @@
-<h1 align="center">DIPEX Project Achievement</h1>
+<h1 align="center">AI Voice Detection System</h1>
 
 ---
 
-### Event
-DIPEX – State Level Project Exhibition
+## Overview
+
+The AI Voice Detection System is a machine learning-based tool developed to analyze and identify human voice from audio input. The system processes sound signals, extracts meaningful features, and predicts output using a trained model.
+
+This project demonstrates how Artificial Intelligence can be applied to audio processing and voice-based applications in real-world scenarios.
 
 ---
 
-### Project Title
-AI Voice Detection System
+## Problem Statement
+
+With the rapid growth of voice-enabled technologies, there is an increasing demand for systems that can automatically detect and analyze voice data. Traditional methods of analyzing audio manually are inefficient and time-consuming.
+
+An intelligent and automated solution is required to process audio signals and identify voice patterns accurately and efficiently.
 
 ---
 
-### Problem Statement
+## Dataset
 
-In today’s digital world, identifying and analyzing voice accurately is important for security, communication, and smart applications. Traditional systems cannot efficiently process voice data or understand patterns effectively.
+The system is trained using a collection of recorded audio samples.
 
-There is a need for an intelligent system that can detect and analyze voice using Artificial Intelligence techniques.
+The dataset includes:
+- Human voice recordings
+- Multiple audio samples for training and testing
+- Audio files converted into a standardized format for processing
 
----
+The dataset is divided into:
+- Training Dataset (used to train the model)
+- Testing Dataset (used to evaluate performance)
 
-### Concept & Solution
-
-The AI Voice Detection System is designed to process audio input and analyze voice signals using machine learning methods.
-
-The system:
-- Accepts voice/audio input  
-- Processes and extracts important audio features  
-- Uses trained AI models for detection and analysis  
-- Provides output based on the learned patterns  
-
-This solution helps in understanding voice data in a more efficient and automated way.
+This helps the model learn patterns and make accurate predictions.
 
 ---
 
-### Technologies Used
+## Methodology
 
-- Python  
-- Machine Learning  
-- Audio Processing  
-- Basic Data Analysis  
+The system works through the following steps:
+
+1. Audio Input  
+   Voice is recorded or uploaded into the system.
+
+2. Preprocessing  
+   Noise reduction and audio normalization are performed.
+
+3. Feature Extraction  
+   Important audio features such as frequency patterns and sound intensity are extracted.
+
+4. Model Training  
+   A machine learning algorithm is trained using the prepared dataset.
+
+5. Prediction  
+   The trained model analyzes new audio input and generates output based on learned patterns.
 
 ---
 
-### Outcome
+## Results
 
-- Successfully developed and demonstrated the working model  
-- Presented the project at DIPEX exhibition  
-- Received appreciation for practical implementation and innovation  
+The AI Voice Detection System successfully processes and analyzes voice input using machine learning techniques.
 
----
+Results indicate:
+- Effective recognition of voice patterns  
+- Accurate processing of audio data  
+- Practical implementation of AI in audio analysis  
 
-### Learning Experience
-
-- Real-world AI project development  
-- Understanding of audio data processing  
-- Project presentation and communication skills  
-- Teamwork and problem-solving experience
+The project provides hands-on experience in applying AI techniques to real-world audio data.
